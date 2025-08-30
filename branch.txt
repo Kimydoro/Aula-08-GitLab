@@ -1,0 +1,107 @@
+Microsoft Windows [versão 10.0.19045.6216]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Windows\system32>cd Aula08-Git-GitLab
+
+C:\Windows\System32\Aula08-Git-GitLab>git init
+Reinitialized existing Git repository in C:/Windows/System32/Aula08-Git-GitLab/.git/
+
+C:\Windows\System32\Aula08-Git-GitLab>npm install touch-cli -g
+
+added 2 packages in 2s
+
+C:\Windows\System32\Aula08-Git-GitLab>touch arquivo.txt
+Touching arquivo.txt
+
+C:\Windows\System32\Aula08-Git-GitLab>git add arquivo.txt
+
+C:\Windows\System32\Aula08-Git-GitLab>git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   arquivo.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        node_modules/
+        package-lock.json
+        package.json
+
+
+C:\Windows\System32\Aula08-Git-GitLab>git ckeckout arquivo.txt
+git: 'ckeckout' is not a git command. See 'git --help'.
+
+The most similar command is
+        checkout
+
+C:\Windows\System32\Aula08-Git-GitLab>git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   arquivo.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        node_modules/
+        package-lock.json
+        package.json
+
+
+C:\Windows\System32\Aula08-Git-GitLab>git checkou arquivo.txt
+git: 'checkou' is not a git command. See 'git --help'.
+
+The most similar command is
+        checkout
+
+C:\Windows\System32\Aula08-Git-GitLab>git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   arquivo.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        node_modules/
+        package-lock.json
+        package.json
+
+
+C:\Windows\System32\Aula08-Git-GitLab>git checkout arquivo.txt
+Updated 0 paths from the index
+
+C:\Windows\System32\Aula08-Git-GitLab>git commit -m "primeiro commit"
+[main (root-commit) 7c2ded1] primeiro commit
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 arquivo.txt
+
+C:\Windows\System32\Aula08-Git-GitLab>git checkout arquivo.txt
+Updated 0 paths from the index
+
+C:\Windows\System32\Aula08-Git-GitLab>git branch positivo
+
+C:\Windows\System32\Aula08-Git-GitLab>git branch positivo2
+
+C:\Windows\System32\Aula08-Git-GitLab>git checkout positivo2
+Switched to branch 'positivo2'
+
+C:\Windows\System32\Aula08-Git-GitLab>git merge positivo
+Already up to date.
+
+C:\Windows\System32\Aula08-Git-GitLab>git branch
+  main
+  positivo
+* positivo2
+
+C:\Windows\System32\Aula08-Git-GitLab>git branch -D positivo
+Deleted branch positivo (was 7c2ded1).
+
+C:\Windows\System32\Aula08-Git-GitLab>
